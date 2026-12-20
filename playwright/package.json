@@ -1,0 +1,20 @@
+{
+  "name": "toolshop-playwright-bdd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + playwright-bdd (Gherkin) end-to-end tests for the Toolshop (practicesoftwaretesting.com)",
+  "scripts": {
+    "bddgen": "bddgen",
+    "test": "bddgen && playwright test",
+    "test:headed": "bddgen && playwright test --headed",
+    "test:ui": "bddgen && playwright test --ui",
+    "report": "playwright show-report playwright-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^24.0.0",
+    "playwright-bdd": "10.0.0",
+    "typescript": "^5.9.0"
+  }
+}

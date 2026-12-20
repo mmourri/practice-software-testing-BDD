@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Playwright output
+playwright/test-results/
+playwright/playwright-report/
+playwright/blob-report/
+playwright/.cache/
+playwright/.features-gen/
+
+# Playwright MCP browser snapshots
+.playwright-mcp/
+
+# VS Code extension runtime files (Copilot "modernize")
+.github/modernize/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local env files
+.env
+.env.*
